@@ -1,5 +1,4 @@
 import { ChatVertexAI } from "@langchain/google-vertexai";
-import {} from "@langchain/google-vertexai/utils";
 import prompt from "./prompt.txt";
 import { HumanMessage, SystemMessage } from "langchain";
 import { GoogleGenAI } from "@google/genai";

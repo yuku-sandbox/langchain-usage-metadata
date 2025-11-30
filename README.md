@@ -1,8 +1,8 @@
-## Overview
+Repro for https://github.com/langchain-ai/langchainjs/issues/9519
 
 ## Repro
 
-```
+```bash
 $ bun run ./src/gemini.ts
 Cache created: projects/149240385104/locations/global/cachedContents/7030122041982320640
 {
